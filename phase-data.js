@@ -21,42 +21,42 @@ window.PHASE_DATA = {
           "plannedStart": "2026-04-13",
           "plannedEnd": "2026-12-30",
           "actualStart": "2026-04-13",
-          "actualEnd": "2027-01-12"
+          "actualEnd": "2027-01-19"
         },
         {
           "phase": "Alpha Testing (Dev Testing)",
           "plannedStart": "2026-04-28",
           "plannedEnd": "2027-01-20",
           "actualStart": "2026-04-28",
-          "actualEnd": "2027-02-04"
+          "actualEnd": "2027-02-15"
         },
         {
           "phase": "Acceptance Testing (UAT/Pre-Prod)",
           "plannedStart": "2027-01-20",
           "plannedEnd": "2027-02-16",
-          "actualStart": "2027-02-05",
-          "actualEnd": "2027-02-22"
+          "actualStart": "2027-02-16",
+          "actualEnd": "2027-03-02"
         },
         {
           "phase": "Release",
           "plannedStart": "2027-02-17",
           "plannedEnd": "2027-02-23",
-          "actualStart": "2027-02-23",
-          "actualEnd": "2027-03-02"
+          "actualStart": "2027-03-03",
+          "actualEnd": "2027-03-08"
         },
         {
           "phase": "Stabilization (Hypercare)",
           "plannedStart": "2027-02-23",
           "plannedEnd": "2027-03-09",
-          "actualStart": "2027-03-02",
-          "actualEnd": "2027-03-16"
+          "actualStart": "2027-03-08",
+          "actualEnd": "2027-03-22"
         },
         {
           "phase": "Retrospective and Closeout",
           "plannedStart": "2027-03-10",
           "plannedEnd": "2027-03-10",
-          "actualStart": "2027-03-17",
-          "actualEnd": "2027-03-17"
+          "actualStart": "2027-03-23",
+          "actualEnd": "2027-03-23"
         }
       ]
     },
