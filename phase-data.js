@@ -99,20 +99,20 @@ window.PHASE_DATA = {
           "plannedStart": "2026-08-28",
           "plannedEnd": "2026-09-14",
           "actualStart": "2026-09-04",
-          "actualEnd": "2026-12-17"
+          "actualEnd": "2026-12-21"
         },
         {
           "phase": "Release",
           "plannedStart": "2026-09-15",
           "plannedEnd": "2026-09-15",
-          "actualStart": "2026-12-18",
-          "actualEnd": "2026-12-18"
+          "actualStart": "2026-12-22",
+          "actualEnd": "2026-12-22"
         },
         {
           "phase": "Stabilization (Hypercare)",
           "plannedStart": "2026-09-16",
           "plannedEnd": "2026-09-29",
-          "actualStart": "2026-12-21",
+          "actualStart": "2026-12-23",
           "actualEnd": "2027-01-13"
         },
         {
